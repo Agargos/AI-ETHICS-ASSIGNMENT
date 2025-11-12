@@ -1,0 +1,27 @@
+AI Ethics Assignment – Written Report
+Author: Agargos Daah | TechRoots Africa | PLP Academy Kenya
+
+PART 1: THEORETICAL UNDERSTANDING
+Algorithmic Bias, Transparency, Explainability, GDPR.
+Principles: Justice, Non-maleficence, Autonomy, Sustainability.
+
+PART 2: CASE STUDY ANALYSIS
+Amazon Hiring Tool:
+- Source: Biased data.
+- Fixes: Data rebalancing, fairness algorithms.
+- Metrics: Equal opportunity, disparate impact.
+
+Facial Recognition:
+- Risks: Misidentification, privacy issues.
+- Solutions: Human oversight, ethical audits.
+
+PART 3: FAIRNESS AUDIT SUMMARY
+Dataset: COMPAS Recidivism.
+Finding: Disparate Impact Ratio < 0.8.
+Fix: Fairness constraints + transparent reporting.
+
+PART 4: ETHICAL REFLECTION
+For my Heartbeat healthcare project:
+- Fair data collection.
+- Transparent AI.
+- Privacy-first design.
